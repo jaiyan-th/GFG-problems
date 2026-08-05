@@ -1,0 +1,21 @@
+# Uncommon Words from Two Sentences
+
+s1 = "this apple is sweet"
+s2 = "this apple is sour"
+
+words = s1.split() + s2.split()
+ans = []
+
+for word in words:
+    if words.count(word) == 1:
+        ans.append(word)
+
+print("Sentence 1:", s1)
+print("Sentence 2:", s2)
+print("Uncommon Words:", ans)
+
+#output:
+
+Sentence 1: this apple is sweet
+Sentence 2: this apple is sour
+Uncommon Words: ['sweet', 'sour']
