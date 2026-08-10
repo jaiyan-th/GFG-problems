@@ -1,0 +1,16 @@
+# This is a matrix row-sum + column-sum problem.
+# I/p: 
+       3 3
+       1 2 3
+       4 5 6
+       7 8 9
+# o/p: 
+      42
+
+
+r=int(input())
+c=int(input())
+a=[list(map(int,input().split())) for i in range(r)]
+mr=max(sum(x) for x in a)
+mc=max(sum(a[i][j] for i in range(r)) for j in range(c))
+print(mr+mc)
