@@ -12,3 +12,13 @@ A structured collection of my daily GeeksforGeeks problem-solving journey with c
 ## Practice resource
 
 Find more problems on [GeeksforGeeks Practice](https://www.geeksforgeeks.org/explore).
+
+## Solution review checklist
+
+Before adding or revising a solution:
+
+- Check the input constraints and expected output.
+- Test typical inputs and applicable edge cases, such as empty input, duplicates, or boundary values.
+- Consider time and space complexity against the problem constraints.
+- Use descriptive names and keep the implementation readable.
+- Include the original problem link when available so readers can find the statement.
